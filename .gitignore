@@ -1,0 +1,6 @@
+venv/
+data/
+*.wav
+*.mp3
+*.npy
+*.pt
