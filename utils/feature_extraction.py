@@ -50,4 +50,3 @@ print("NumPy files saved as X.npy and y.npy")
 print("Feature shape:", X.shape)
 print("Label shape:", y.shape)
 print("Unique emotions:", np.unique(y))
-
